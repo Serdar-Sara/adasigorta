@@ -1,0 +1,37 @@
+[
+  {"name":"Kasko Teminatı","description":"Araç hasar teminatı","policyType":"TRAFFIC","basePremium":"500.00","coverageLimit":"100000.00","active":true},
+  {"name":"Sorumluluk Teminatı","description":"Üçüncü şahıs sorumluluk","policyType":"TRAFFIC","basePremium":"150.00","coverageLimit":"50000.00","active":true},
+  {"name":"Kaza Başına Sağlık","description":"Kaza sonrası sağlık giderleri","policyType":"TRAFFIC","basePremium":"120.00","coverageLimit":"30000.00","active":true},
+  {"name":"Araç Çekici","description":"Yol yardım ve çekici","policyType":"TRAFFIC","basePremium":"80.00","coverageLimit":"5000.00","active":true},
+  {"name":"Cam Kırılması","description":"Cam kırılmalarına karşı","policyType":"TRAFFIC","basePremium":"60.00","coverageLimit":"4000.00","active":true},
+
+  {"name":"Hırsızlık","description":"Araç çalınma teminatı","policyType":"CASCO","basePremium":"300.00","coverageLimit":"80000.00","active":true},
+  {"name":"Doğal Afet","description":"Sel, deprem, fırtına","policyType":"CASCO","basePremium":"200.00","coverageLimit":"60000.00","active":true},
+  {"name":"Mini Onarım","description":"Küçük hasarlar","policyType":"CASCO","basePremium":"90.00","coverageLimit":"2000.00","active":true},
+  {"name":"Anahtar Kaybı","description":"Anahtar kaybı/çalıntı","policyType":"CASCO","basePremium":"70.00","coverageLimit":"1500.00","active":true},
+  {"name":"İkame Araç","description":"Onarım süresince araç","policyType":"CASCO","basePremium":"110.00","coverageLimit":"5000.00","active":true},
+
+  {"name":"Yatarak Tedavi","description":"Hastanede tedavi","policyType":"HEALTH","basePremium":"400.00","coverageLimit":"200000.00","active":true},
+  {"name":"Ayakta Tedavi","description":"Poliklinik hizmetleri","policyType":"HEALTH","basePremium":"250.00","coverageLimit":"100000.00","active":true},
+  {"name":"Doğum","description":"Doğum teminatı","policyType":"HEALTH","basePremium":"180.00","coverageLimit":"60000.00","active":true},
+  {"name":"Diş","description":"Diş tedavileri","policyType":"HEALTH","basePremium":"120.00","coverageLimit":"20000.00","active":true},
+  {"name":"Gözlük/Lens","description":"Görme desteği","policyType":"HEALTH","basePremium":"90.00","coverageLimit":"5000.00","active":true},
+
+  {"name":"Yangın","description":"Yangın teminatı","policyType":"HOME","basePremium":"350.00","coverageLimit":"300000.00","active":true},
+  {"name":"Hırsızlık","description":"Eşya hırsızlığı","policyType":"HOME","basePremium":"180.00","coverageLimit":"50000.00","active":true},
+  {"name":"Su Baskını","description":"Su baskını teminatı","policyType":"HOME","basePremium":"140.00","coverageLimit":"40000.00","active":true},
+  {"name":"Cam Kırılması","description":"Cam kırılmaları","policyType":"HOME","basePremium":"70.00","coverageLimit":"3000.00","active":true},
+  {"name":"Sorumluluk","description":"Komşuluk sorumluluğu","policyType":"HOME","basePremium":"95.00","coverageLimit":"15000.00","active":true},
+
+  {"name":"Sağlık","description":"Seyahat sağlık","policyType":"TRAVEL","basePremium":"120.00","coverageLimit":"20000.00","active":true},
+  {"name":"Bagaj","description":"Bagaj kaybı","policyType":"TRAVEL","basePremium":"60.00","coverageLimit":"5000.00","active":true},
+  {"name":"Uçuş Gecikmesi","description":"Gecikme tazmini","policyType":"TRAVEL","basePremium":"45.00","coverageLimit":"2000.00","active":true},
+  {"name":"Sorumluluk","description":"Üçüncü şahıs sorumluluk","policyType":"TRAVEL","basePremium":"55.00","coverageLimit":"4000.00","active":true},
+  {"name":"Ferdi Kaza","description":"Kaza teminatı","policyType":"TRAVEL","basePremium":"75.00","coverageLimit":"10000.00","active":true},
+
+  {"name":"Vefat","description":"Vefat teminatı","policyType":"LIFE","basePremium":"220.00","coverageLimit":"250000.00","active":true},
+  {"name":"Sakatlık","description":"Daimi sakatlık","policyType":"LIFE","basePremium":"180.00","coverageLimit":"150000.00","active":true},
+  {"name":"Kritik Hastalık","description":"Kritik hastalıklar","policyType":"LIFE","basePremium":"160.00","coverageLimit":"120000.00","active":true},
+  {"name":"İşsizlik","description":"İşsizlik teminatı","policyType":"LIFE","basePremium":"90.00","coverageLimit":"60000.00","active":true},
+  {"name":"Hastane Yatış","description":"Günlük yatış ödemesi","policyType":"LIFE","basePremium":"70.00","coverageLimit":"30000.00","active":true}
+]
